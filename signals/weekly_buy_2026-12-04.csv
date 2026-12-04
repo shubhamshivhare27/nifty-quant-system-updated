@@ -1,0 +1,4 @@
+date,ticker,strategy_id,strategy_name,signal_type,triggered_conditions,close_weekly,SSF50_weekly,RSI14_weekly,RSI14_MA_weekly,variant,exit_type
+2026-11-30,HDFCSML250.NS,S5_weekly_etf_breakout,Weekly ETF Breakout [Mod-1],BUY,price_crossed_above_SSF50_weekly | RSI14_above_RSI14_MA,181.68,180.17,55.85,53.77,Modified-1,MANUAL
+2026-11-30,MOMOMENTUM.NS,S5_weekly_etf_breakout,Weekly ETF Breakout [Mod-1],BUY,price_crossed_above_SSF50_weekly | RSI14_above_RSI14_MA,61.38,60.86,51.69,45.85,Modified-1,MANUAL
+2026-11-30,MODEFENCE.NS,S5_weekly_etf_breakout,Weekly ETF Breakout [Mod-1],BUY,price_crossed_above_SSF50_weekly | RSI14_above_RSI14_MA,105.97,102.83,59.14,51.35,Modified-1,MANUAL
